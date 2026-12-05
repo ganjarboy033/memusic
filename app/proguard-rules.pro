@@ -1,0 +1,1 @@
+-keepclassmembers class dev.meemusic.WebBridge { @android.webkit.JavascriptInterface <methods>; }

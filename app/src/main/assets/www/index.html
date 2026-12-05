@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="id"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<link rel="stylesheet" href="style.css"></head>
+<body>
+<header id="top">
+  <div id="hMain"><div class="logo"><i></i>MeeMusic</div>
+    <div class="hi"><button data-ic="cast" id="bCast"></button><button data-ic="bell" id="bBell"></button><button data-ic="search" id="bSearch"></button></div></div>
+  <form id="sForm" hidden><button type="button" data-ic="back" id="sBack"></button><input id="sIn" placeholder="Cari lagu, video, playlist" enterkeyhint="search"></form>
+</header>
+<div id="chips"></div>
+<main>
+  <section id="v-home" class="view on"><div id="feed"></div></section>
+  <section id="v-shorts" class="view"><div id="shorts"></div></section>
+  <section id="v-dl" class="view"><h2 class="vt">Downloads</h2><div id="dlList"></div></section>
+  <section id="v-you" class="view"><div id="you"></div></section>
+</main>
+<div id="mini" hidden><img id="mImg"><div class="mt"><b id="mTitle"></b><small id="mArt"></small></div><button id="mPlay"></button><button id="mClose" data-ic="close"></button></div>
+<nav id="nav">
+  <button data-v="home" class="on"><span data-ic="home"></span>Beranda</button>
+  <button data-v="shorts"><span data-ic="shorts"></span>Shorts</button>
+  <button data-v="dl"><span data-ic="download"></span>Downloads</button>
+  <button data-v="you"><span data-ic="user"></span>You</button>
+</nav>
+<section id="watch"><div id="wHead"><button data-ic="back" id="wBack"></button><button data-ic="pip" id="wPip"></button></div>
+  <div id="slot"></div><div id="wBody"></div></section>
+<div id="scrim"></div><div id="sheet"></div><div id="toast"></div>
+<script src="app.js"></script></body></html>
